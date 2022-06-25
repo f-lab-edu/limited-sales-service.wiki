@@ -2,6 +2,26 @@ Welcome to the Apple-Market wiki!
 
 Jeung & Dasol
 
+_2022-06-24 회의_
+---
+_회의_
+- Rabbit MQ 학습.
+- MQ 사용범위 확인.
+- MySql 적용.
+- 프로젝트 Setup
+
+_조사목록_
+- 시스템 디자인 확인.
+
+_차주간 목표작업_
+- ~화면별 기능정의 (API)~
+- ~Rabbit MQ 적용~
+- 시스템 디자인 그리기.
+
+
+<br/>
+
+
 _2022-06-23 회의_
 ---
 _회의_
