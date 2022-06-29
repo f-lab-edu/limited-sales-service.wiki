@@ -1,4 +1,4 @@
-Welcome to the Apple-Market wiki!
+Welcome to the limited-sales-service wiki!
 
 Jeung & Dasol
 
